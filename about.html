@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Celyesta Bilqiis Putri Agata</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      background: #fef2f8;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(to right, #f9a8d4, #f472b6);
+      padding: 1rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+    }
+
+    .nav-menu { list-style: none; display: flex; gap: 20px; margin:0; padding:0; }
+    .nav-link { color: #fff; text-decoration: none; }
+    .nav-link.active { border-bottom: 2px solid #fff; }
+
+    /* Hero */
+    .about-hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(135deg, #f9a8d4, #ec4899);
+      color: #fff;
+      gap: 40px;
+    }
+
+    .about-hero img {
+      width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .about-hero-text h1 {
+      font-size: 2.5rem;
+      margin: 0 0 10px 0;
+    }
+
+    .about-hero-text p {
+      font-size: 1.2rem;
+      line-height: 1.5;
+    }
+
+    /* About content */
+    .about-content {
+      padding: 60px 20px;
+    }
+
+    .about-text h2 {
+      color: #be185d;
+      font-size: 2rem;
+      margin-top: 0;
+    }
+
+    .about-text p {
+      margin-top: 10px;
+      line-height: 1.6;
+    }
+
+    /* Informasi pribadi */
+    .info-card {
+      margin-top: 20px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* Skills */
+    .skills { 
+      background: #fff; 
+      padding: 60px 20px; 
+      text-align: center; /* menengahkan judul */
+    }
+    .skills h2.section-title {
+      margin-bottom: 40px;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      justify-content: center; /* menengahkan grid */
+    }
+    .skills-grid .skill {
+      background: #fff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center; /* isi card terpusat */
+    }
+
+    /* Hobbies */
+    .hobbies {
+      padding: 60px 20px;
+      text-align: center; /* menengahkan judul */
+    }
+    .hobbies h2.section-title {
+      margin-bottom: 40px;
+    }
+    .hobby-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      justify-content: center; /* menengahkan grid */
+    }
+    .hobby-card {
+      background: #fff;
+      padding: 20px;
+      text-align: center; /* isi card terpusat */
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background: #f472b6;
+      color: #fff;
+      margin-top: 40px;
+    }
+
+    /* Responsif */
+    @media (max-width: 768px) {
+      .about-hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+      .about-hero img {
+        width: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <h2>Celyesta Bilqiis Putri Agata</h2>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link active">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION DENGAN FOTO -->
+  <section class="about-hero">
+    <img src="images/cely.jpg" alt="Foto Celyesta" style="width:250px; border-radius:20px; box-shadow:0 8px 20px rgba(0,0,0,0.2);">
+    <div class="about-hero-text">
+      <h1>Tentang Saya</h1>
+      <p>Mengenal lebih dekat <strong>Celyesta Bilqiis Putri Agata</strong>, mahasiswa D4 Manajemen Informatika yang tertarik pada teknologi, desain, dan pengembangan aplikasi.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT CONTENT TANPA FOTO -->
+  <section class="about-content">
+    <div class="container">
+      <div class="about-text">
+        <h2>Halo! Saya Celyesta 👋</h2>
+        <p>Saya adalah mahasiswa <strong>D4 Manajemen Informatika</strong> yang memiliki ketertarikan besar pada dunia teknologi, desain, dan pengembangan aplikasi. Saya percaya bahwa teknologi bukan hanya alat, tapi solusi untuk membuat hidup menjadi lebih mudah dan efisien.</p>
+        <p>Selain coding, saya suka mempelajari hal-hal baru, menjelajahi tempat baru saat travelling, serta membuat proyek digital yang memberikan dampak nyata.</p>
+
+        <!-- INFORMASI PRIBADI -->
+        <div class="info-card">
+          <h3>📌 Informasi Pribadi</h3>
+          <div class="info-grid">
+            <div><strong>Nama:</strong> Celyesta Bilqiis Putri Agata</div>
+            <div><strong>NIM:</strong> 24091397021</div>
+            <div><strong>Program Studi:</strong> D4 Manajemen Informatika</div>
+            <div><strong>Semester:</strong> 3 (Tiga)</div>
+            <div><strong>Email:</strong> celyestaagta@email.com</div>
+            <div><strong>Asal:</strong> Mojokerto, Indonesia</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills">
+    <div class="container">
+      <h2 class="section-title">💻 Keahlian Saya</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <h3>Frontend</h3>
+          <p>HTML / CSS / JavaScript</p>
+        </div>
+        <div class="skill">
+          <h3>Backend</h3>
+          <p>PHP / MySQL / Node.js</p>
+        </div>
+        <div class="skill">
+          <h3>Tools</h3>
+          <p>GitHub / Figma</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOBBIES -->
+  <section class="hobbies">
+    <div class="container">
+      <h2 class="section-title">🌟 Minat & Hobi</h2>
+      <div class="hobby-grid">
+        <div class="hobby-card">
+          <span>📷</span>
+          <h3>Fotografi</h3>
+          <p>Mengasah kreativitas visual dan estetika desain.</p>
+        </div>
+        <div class="hobby-card">
+          <span>🌍</span>
+          <h3>Travelling</h3>
+          <p>Menemukan inspirasi dan ide baru dari pengalaman baru.</p>
+        </div>
+        <div class="hobby-card">
+          <span>💡</span>
+          <h3>Belajar Teknologi</h3>
+          <p>Selalu penasaran dengan inovasi digital terbaru.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2025 Celyesta Bilqiis Putri Agata. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
